@@ -64,6 +64,10 @@
    (your project) pkg> add https://github.com/terukichi/ImageProcessing.git
    ```
 
+## Example
+
+[ImageProcessing-demo](https://github.com/terukichi/ImageProcessing-demo.git)
+
 ## Functions
 
 ### IO
@@ -166,11 +170,11 @@ using ImageProcessing.Filter
 - Unsharp Masking
 
   ```julia
-  unsharpMasking(data::dataPGM, k::Integer)::dataPGM
+  unsharpMasking(data::dataPGM, k::Real)::dataPGM
   ```
 
   ```julia
-  unsharpMasking(data::dataPPM, k::Integer)::dataPPM
+  unsharpMasking(data::dataPPM, k::Real)::dataPPM
   ```
 
 ### FrequencyFilter
