@@ -9,7 +9,7 @@
 """
 # Unsharp Masking
 ```julia
-  unsharpMasking(data::dataPGM, k::Integer)::dataPGM
+  unsharpMasking(data::dataPGM, k::Real)::dataPGM
 ```
 
 ## Summary
@@ -17,12 +17,12 @@ Unsharp masking
 
 ## Arguments
 - `data::dataPGM`
-- `k::Integer`
+- `k::Real`
 
 ## Return value
 - `data::dataPGM`
 """
-function unsharpMasking(data::dataPGM, k::Integer)::dataPGM
+function unsharpMasking(data::dataPGM, k::Real)::dataPGM
     width::UInt = data.width
     height::UInt = data.height
     filter::Matrix{Float64} = [-k/9.0 -k/9.0 -k/9.0;
@@ -35,7 +35,7 @@ end
 """
 # Unsharp Masking
 ```julia
-  unsharpMasking(data::dataPPM, k::Integer)::dataPPM
+  unsharpMasking(data::dataPPM, k::Real)::dataPPM
 ```
 
 ## Summary
@@ -43,12 +43,12 @@ Unsharp masking
 
 ## Arguments
 - `data::dataPPM`
-- `k::Integer`
+- `k::Real`
 
 ## Return values
 - `data::dataPPM`
 """
-function unsharpMasking(data::dataPPM, k::Integer)::dataPPM
+function unsharpMasking(data::dataPPM, k::Real)::dataPPM
     magic_num::String = data.magic_num
     width::UInt = data.width
     height::UInt = data.height
