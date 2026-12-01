@@ -64,26 +64,6 @@
    (your project) pkg> add https://github.com/terukichi/ImageProcessing.git
    ```
 
-## Example
-
-```julia
-import ImageProcessing
-using ImageProcessing.IO
-using ImageProcessing.Filter
-
-img = loadPGM("image.pgm")
-filtered = averagingFilter(img)
-savePGM("output.pgm", filtered)
-
-
-using ImageProcessing.FrequencyFilter
-
-fft_img = fft(img)
-freqFiltered = lowPassFilter(fft_img, 100.0)
-ifft_img = ifft(freqFiltered)
-savePGM("output2.pgm", ifft_img)
-```
-
 ## Functions
 
 ### IO
